@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Материалы и рецепты — Домашняя выпечка</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="images/logo.svg" alt="Логотип сайта: круглый пирог" width="60" height="60">
+  <h1>Рецепты и материалы</h1>
+  <nav aria-label="Основное меню"><ul><li><a href="index.html">Главная</a></li><li><a href="recipes.html" aria-current="page">Материалы</a></li><li><a href="about.html">Об авторе</a></li></ul></nav>
+</header>
+<main>
+
+<nav aria-label="Оглавление">
+  <h2>Оглавление</h2>
+  <ol>
+    <li><a href="#charlotte">Шарлотка</a></li>
+    <li><a href="#muffins">Маффины с черникой</a></li>
+    <li><a href="#compare">Сравнение видов теста</a></li>
+    <li><a href="#docs">Шпаргалки</a></li>
+    <li><a href="#media">Аудио и видео</a></li>
+  </ol>
+</nav>
+
+<article id="charlotte" class="hrecipe">
+  <h2 class="fn">Шарлотка с яблоками</h2>
+  <p class="summary">Простой яблочный пирог на бисквитном тесте.</p>
+  <img class="photo" src="images/charlotte.jpg" alt="Готовая шарлотка с золотистой корочкой" width="320" height="210" loading="lazy">
+  <p>Выход: <span class="yield">8 порций</span>. Время: <span class="duration"><span class="value-title" title="PT1H"></span>1 час</span>. Автор рецепта на сайте: <span class="author">Александр Жиляев</span>.</p>
+  <h3>Ингредиенты</h3>
+  <ul>
+    <li class="ingredient">яйца — 4 шт.</li>
+    <li class="ingredient">сахар — 180 г</li>
+    <li class="ingredient">мука — 160 г</li>
+    <li class="ingredient">яблоки — 4 шт.</li>
+  </ul>
+  <h3>Приготовление</h3>
+  <div class="instructions">
+    <ol>
+      <li>Разогрейте духовку до 180 °C.</li>
+      <li>Взбейте яйца с сахаром до светлой пены.</li>
+      <li>Аккуратно вмешайте муку.</li>
+      <li>Выложите яблоки в форму и залейте тестом.</li>
+      <li>Выпекайте 40 минут и проверьте деревянной шпажкой.</li>
+    </ol>
+  </div>
+</article>
+
+<article id="muffins" itemscope itemtype="https://schema.org/Recipe">
+  <h2 itemprop="name">Маффины с черникой</h2>
+  <img itemprop="image" src="images/muffins.jpg" alt="Три маффина с черникой в фиолетовых формочках" width="320" height="210" loading="lazy">
+  <p itemprop="description">Небольшие кексы, которые удобно брать с собой.</p>
+  <p>Выход: <span itemprop="recipeYield">12 штук</span>. Время: <time itemprop="totalTime" datetime="PT40M">40 минут</time>. Автор: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Александр Жиляев</span></span>.</p>
+  <h3>Ингредиенты</h3>
+  <ul>
+    <li itemprop="recipeIngredient">мука — 250 г</li>
+    <li itemprop="recipeIngredient">сахар — 120 г</li>
+    <li itemprop="recipeIngredient">молоко — 180 мл</li>
+    <li itemprop="recipeIngredient">масло растительное — 80 мл</li>
+    <li itemprop="recipeIngredient">яйцо — 1 шт.</li>
+    <li itemprop="recipeIngredient">разрыхлитель — 10 г</li>
+    <li itemprop="recipeIngredient">черника — 150 г</li>
+  </ul>
+  <h3>Приготовление</h3>
+  <p itemprop="recipeInstructions">Смешайте сухие продукты, отдельно — жидкие, соедините их, добавьте чернику и выпекайте в формочках 25 минут при 190 °C.</p>
+</article>
+
+<section id="compare">
+  <h2>Сравнение видов теста</h2>
+  <table>
+    <caption>Четыре популярных вида теста</caption>
+    <thead>
+      <tr><th scope="col">Тесто</th><th scope="col">Чем поднимается</th><th scope="col">Температура</th><th scope="col">Сложность</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Бисквитное</th><td>Взбитые яйца</td><td rowspan="2">170–180 °C</td><td>Средняя</td></tr>
+      <tr><th scope="row">Песочное</th><td>Почти не поднимается</td><td>Низкая</td></tr>
+      <tr><th scope="row">Дрожжевое</th><td>Дрожжи</td><td>180–200 °C</td><td>Высокая</td></tr>
+      <tr><th scope="row">Слоёное</th><td>Пар между слоями</td><td>200–220 °C</td><td>Высокая</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="4">Значения ориентировочные: сверяйтесь с рецептом и своей духовкой.</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section id="docs">
+  <h2>Шпаргалки</h2>
+  <p>Ссылки открывают документ во фрейме ниже:
+    <a href="measures.html" target="docframe">меры продуктов</a>,
+    <a href="temperature.html" target="docframe">температуры духовки</a>.</p>
+  <iframe name="docframe" src="measures.html" title="Кухонная шпаргалка" width="600" height="260"></iframe>
+</section>
+
+<section id="media">
+  <h2>Аудио и видео</h2>
+  <h3>Сигнал таймера</h3>
+  <audio controls preload="metadata">
+    <source src="media/timer.ogg" type="audio/ogg">
+    <source src="media/timer.mp3" type="audio/mpeg">
+    <a href="media/timer.mp3">Скачать сигнал таймера</a>
+  </audio>
+  <p>Пояснение: четыре секунды коротких сигналов — знак, что пора проверить пирог.</p>
+  <h3>Шаги приготовления шарлотки</h3>
+  <video controls preload="metadata" width="640" height="420">
+    <source src="media/steps.webm" type="video/webm">
+    <source src="media/steps.mp4" type="video/mp4">
+    <track kind="captions" src="media/steps.vtt" srclang="ru" label="Русские субтитры">
+    <a href="media/steps.mp4">Скачать видео</a>
+  </video>
+  <p>Расшифровка (видео без звука): взбить яйца с сахаром, добавить муку, выложить яблоки, выпекать при 180 °C.</p>
+  <h3>Видеорецепт на YouTube</h3>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/fSr-pfjdcWw" title="Видеорецепт классической шарлотки на YouTube" allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <p><a href="https://www.youtube.com/watch?v=fSr-pfjdcWw">Смотреть видеорецепт шарлотки на YouTube</a>. Это ролик стороннего автора о классической шарлотке; пропорции в нём отличаются от рецепта выше.</p>
+</section>
+</main>
+<aside>
+  <h2>Совет</h2>
+  <p>Не открывайте духовку первые 25 минут, иначе бисквит может <strong>осесть</strong>.</p>
+</aside>
+<footer>
+  <p><small>© 2026 «Домашняя выпечка». Иллюстрации, аудио и видео созданы специально для этого сайта.</small></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+Проверка: Nu Html Checker (vnu.jar), 22.12.2026
+Файлы: index.html, recipes.html, about.html, measures.html, temperature.html, style.css
+Результат: ошибок и предупреждений нет.
+
+Проверка локальных ссылок и якорей скриптом: битых нет.
+На каждой странице один h1, уровни заголовков не пропущены.

@@ -1,0 +1,9 @@
+body{max-width:52rem;margin:auto;padding:1rem;font-family:system-ui,sans-serif;line-height:1.6;background:#fffaf2;color:#2f2418}
+nav ul{display:flex;gap:1rem;list-style:none;padding:0;flex-wrap:wrap}
+a{color:#8a4b12}
+img,video,iframe{max-width:100%}
+img,video{height:auto}
+figure{margin:0}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #c9a87c;padding:.4rem}
+aside{background:#f6e7cc;padding:.5rem 1rem;border-radius:.5rem}
